@@ -1,0 +1,25 @@
+@use "sass:math";
+
+@function strip-unit($value) {
+    @return math.div($value, ($value * 0 + 1));
+}
+
+@function numToRem($value) {
+    @return math.div(strip-unit($value), 10) * 1rem;
+}
+
+@function numToPx($value) {
+    @return strip-unit($value) * 1px;
+}
+
+@function pxToRem($value) {
+    @return math.div(strip-unit($value), 10) * 1rem;
+}
+
+@function remToNum($value) {
+    @return strip-unit($value) * 10;
+}
+
+@function remToPx($value) {
+    @return remToNum($value) * 1px;
+}

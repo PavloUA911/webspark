@@ -1,0 +1,32 @@
+// Container
+$container-padding: 24px;
+$container-padding-mobile: 16px;
+$container-max-width: 960px;
+
+// Breakpoints
+$desktop: 1200px;
+$tablet: 990px;
+$mobile: 767px;
+$mobile-small: 575px;
+
+// Adaptive sizing
+$adaptive-min-width: 375px;
+$adaptive-max-width: $container-max-width;
+
+// Colors
+$white: #ffffff;
+$black: #000000;
+$transparent: rgba(0, 0, 0, 0);
+
+$text-color: #333333;
+$muted-color: #8f8f8f;
+$border-color: #dedede;
+$accent-color: #4090db;
+$bg-color: #fafafa;
+
+// Fonts
+$primary-font: "Montserrat", Arial, sans-serif;
+$secondary-font: "Roboto", Arial, sans-serif;
+
+// Transitions
+$transition: 0.25s ease;
